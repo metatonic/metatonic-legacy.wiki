@@ -8,8 +8,6 @@
 
 ## [[ Editors ]]
 
-***
-
 [[ React ]]
 * [[ Record Editor ]]
 * [[ Value (Number/Date Editor ]]
