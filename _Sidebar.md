@@ -2,36 +2,36 @@
 
 ## [[ Models ]]
 
-[[Models using TypeScript decorators]]
+* [[Models using TypeScript decorators]]
 
-[[Models using JSON]]
+* [[Models using JSON]]
 
-[[Models using builder functions]]
+* [[Models using builder functions]]
 
 ## [[ Editors ]]
 
-[[ Record Editors (React) ]]
+* [[ Record Editors (React) ]]
 
-[[ Value Editors (React) ]]
+* [[ Value Editors (React) ]]
 
-[[ List/Table Editors (React) ]]
+* [[ List/Table Editors (React) ]]
 
-[[ Selectors (React) ]] 
+* [[ Selectors (React) ]] 
 
 ## [[ Built Types ]]
 
-[[ Numeric Types ]]
+* [[ Numeric Types ]]
 
-[[ Date Types ]]
+* [[ Date Types ]]
 
-[[ Text Types ]]
+* [[ Text Types ]]
 
-[[ Record Types ]]
+* [[ Record Types ]]
 
-[[ Code Description ]]
+* [[ Code Description ]]
 
 ## Validations
-[[ Built-in Validations ]]
+* [[ Built-in Validations ]]
 
-[[ Custom Validations ]]
+* [[ Custom Validations ]]
 
