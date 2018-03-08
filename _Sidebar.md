@@ -8,8 +8,22 @@
 
 ## [[ Editors ]]
 
-[[ React ]]
-* [[ Record Editor ]]
-* [[ Value (Number/Date Editor ]]
-* [[ Text Editor ]]
+[[ Record Editors (React) ]]
+
+[[ Value Editors (React) ]]
+
+[[ List/Table Editors (React) ]]
+
+[[ Selectors (React) ]] 
+
+## [[ Built Types ]]
+[[ Numeric Types ]]
+[[ Date Types ]]
+[[ Text Types ]]
+[[ Record Types ]]
+[[ Code Description ]]
+
+## Validations
+[[ Built-in Validations ]]
+[[ Custom Validations ]]
 
