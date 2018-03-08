@@ -2,7 +2,7 @@
 
 ## [[ Models ]]
 
-* [[Models using TypeScript decorators]]
+* [[Models using decorators]]
 * [[Models using JSON]]
 * [[Models using builder functions]]
 
