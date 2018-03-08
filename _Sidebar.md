@@ -3,19 +3,14 @@
 ## [[ Models ]]
 
 [[Models using TypeScript decorators]]
-
 [[Models using JSON]]
-
 [[Models using builder functions]]
 
 ## [[ Editors ]]
 
 [[ Record Editors (React) ]]
-
 [[ Value Editors (React) ]]
-
 [[ List/Table Editors (React) ]]
-
 [[ Selectors (React) ]] 
 
 ## [[ Built Types ]]
