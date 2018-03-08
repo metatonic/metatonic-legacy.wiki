@@ -1,4 +1,4 @@
-[[ Home|Installation and Setup ]]
+[[ Installation and Setup|Home ]]
 
 ## [[ Models ]]
 
