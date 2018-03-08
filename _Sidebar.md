@@ -1,4 +1,5 @@
 [[ Installation and Setup|Home ]]
+[[ API tree ]]
 
 ## [[ Models ]]
 
