@@ -1,0 +1,1 @@
+Metatonic is driven by a schema that you create. The metatonic schema is stored in a Plain-Old-JavaScript-Object and can be created from a JSON file, using TypeScript, or (soon) builder functions.
