@@ -1,6 +1,4 @@
-### [[ Models ]]
-
-***
+## [[ Models ]]
 
 [[Models using TypeScript decorators]]
 
@@ -8,7 +6,7 @@
 
 [[Models using builder functions]]
 
-### [[ Editors ]]
+## [[ Editors ]]
 
 ***
 
