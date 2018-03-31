@@ -15,7 +15,7 @@
 * [[ Selectors (React) ]] 
 
 ## [[ Built Types ]]
-* [[ Numeric Types ]]
+* [[ Built Types ]](#Record-Types)
 * [[ Date Types ]]
 * [[ Text Types ]]
 * [[ Record Types ]]
