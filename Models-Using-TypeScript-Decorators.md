@@ -13,7 +13,7 @@ export class Address {
     @field(Text, 'City', { maxLength: 50 })
     city;
 
-    @field(State, 'State', { maxLength: 50 })
+    @select(State, 'State', { maxLength: 50 })
     state;
 
     @field(Text, 'City', { maxLength: 50 })
