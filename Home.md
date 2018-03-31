@@ -16,14 +16,6 @@ let appReducer = combineReducers({
 })
 let store = createStore(, inititialFormState, applyMiddleware(metatonicApp));
 
-ReactDOM.render(
-    <Provider store={store}>
-        <App />
-    </Provider>,
-    document.getElementById('root')
-);
-
-
 let HomeMetaForm = connect(
     ({homeForm}) => homeForm
      (dispatch)  => { onFormEvent: (action) => dispatch({...action, meta: { formId: 'homeForm' } }) }
@@ -35,10 +27,13 @@ export class App extends React.Component {
 	    <HomeMetaForm />
     }
 }
-store.dispatch({
-   type: 'METATONIC__FORM_LOAD', 
-   payload: { recordName: 'Home', recordId: 1 }, 
-   meta: { formId: 'homeForm' }
-});
+await metatonicApp.loadForm('homeForm', 'Home', 1); // Don't need to wait if we don't want to, async and sync rendering both supported
+
+ReactDOM.render(
+    <Provider store={store}>
+        <App />
+    </Provider>,
+    document.getElementById('root')
+);
 ````
 
