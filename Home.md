@@ -14,7 +14,7 @@ let appReducer = combineReducers({
         contexts: 'default' // not really needed but here to show you that you can have multiple metatonic setups
     })
 })
-let store = createStore(, inititialFormState, applyMiddleware(metatonicApp));
+let store = createStore(appReducer, inititialFormState, applyMiddleware(metatonicApp));
 
 let HomeMetaForm = connect(
     ({homeForm}) => metatonicApp.mapStateToProps(homeForm)
