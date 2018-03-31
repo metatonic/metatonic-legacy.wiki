@@ -8,7 +8,6 @@ npm install --save metatonic-core metatonic-react metatonic-redux metatonic-reac
 Super basic single form boilerplate
 ````TypeScript
 let metatonicApp = createMetatonicReduxApp();
-let inititialFormState = await fetchInitialFormState(metatonicApp.contexts.default, 'Home', 1);
 let appReducer = combineReducers({
     homeForm: metatonicApp.createFormReducer({
         formId: 'homeForm',
@@ -36,5 +35,10 @@ export class App extends React.Component {
 	    <HomeMetaForm />
     }
 }
+store.dispatch({
+   type: 'METATONIC__FORM_LOAD', 
+   payload: { recordName: 'Home', recordId: 1 }, 
+   meta: { formId: 'homeForm' }
+});
 ````
 
