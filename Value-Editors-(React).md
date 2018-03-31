@@ -1,3 +1,4 @@
+````TypeScript
 @editorFor("numeric", InputBoxLabelContainer, { isDefault: true })
 export class NumericEditor extends BaseEditor<Numeric, NumericTypeInfo, BaseEditorModel<Numeric>, void> {
     render() {
@@ -14,3 +15,4 @@ export class NumericEditor extends BaseEditor<Numeric, NumericTypeInfo, BaseEdit
         );
     }
 }
+````
