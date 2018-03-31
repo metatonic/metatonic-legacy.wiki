@@ -15,11 +15,10 @@
 * [[ Selectors (React) ]] 
 
 ## [[ Built Types ]]
-* [[ Built Types ]](#Record-Types)
-* [[ Date Types ]]
-* [[ Text Types ]]
-* [[ Record Types ]]
-* [[ Code Description ]]
+* [Numeric Types](https://github.com/beattyml1/metatonic/wiki/Built-Types#Numeric-Types)
+* [ Date Types ](https://github.com/beattyml1/metatonic/wiki/Built-Types#Date-Time-Types)
+* [ Text Types ](https://github.com/beattyml1/metatonic/wiki/Built-Types#Text-Types)
+* [ Record Types ](https://github.com/beattyml1/metatonic/wiki/Built-Types#Record-Types)
 
 ## Validations
 * [[ Built-in Validations ]]
