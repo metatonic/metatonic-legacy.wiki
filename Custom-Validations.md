@@ -1,9 +1,13 @@
 ````TypeScript
-@validation('numberThatMustNotBeNamed', 'Optional Label', { magicNumber: '1' })
+@validation('numberThatMustNotBeNamed', 'Optional Label')
 const myValidation: Validation = 
-   (value: any, type: SchemaType, field: SchemaField, config?: ValidationConfig, params?: T) =>
+   (value: any, type: SchemaType, field: SchemaField, config?: ValidationConfig, params?: { magicNumber }) =>
         value == params.magicNumber ? [`Must not equal magic number: ${params.magicNumber}`] : [];
 
+````
+````TypeScript
+@field('someField', 'Some Field', {customValidations: getValidation('numberThatMustNotBeNamed', { magicNumber: '1' })})
+someField: string;
 ````
 
 Related types
