@@ -1,3 +1,5 @@
+# Metatonic + React and Redux
+
 To install
 
 ````bash
@@ -37,3 +39,5 @@ ReactDOM.render(
 );
 ````
 
+# Angular, Vue, Ember, AnuglarJs, Knockout, Backbone, Flux, etc
+Right now React and Redux are the only view and state layers that have implementations but metatonic was designed to be able to be extended with plugins for any view library that works well with one way binding and should work well with any flux/redux style view management solution that accepts actions/events and gives state object(s).  In fact the react and redux layers are really just official plugins themselves.
