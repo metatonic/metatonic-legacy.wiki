@@ -4,6 +4,7 @@ const myValidation: Validation =
    (value: any, type: SchemaType, field: SchemaField, config?: ValidationConfig, params?: T) =>
         value == params.magicNumber ? [`Must not equal magic number: ${params.magicNumber}`] : [];
 
+````
 
 Related types
 ```` TypeScript
