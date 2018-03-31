@@ -17,8 +17,8 @@ let appReducer = combineReducers({
 let store = createStore(, inititialFormState, applyMiddleware(metatonicApp));
 
 let HomeMetaForm = connect(
-    ({homeForm}) => homeForm
-     (dispatch)  => { onFormEvent: (action) => dispatch({...action, meta: { formId: 'homeForm' } }) }
+    ({homeForm}) => metatonicApp.mapStateToProps(homeForm)
+     (dispatch)  => metatonicApp.mapStateToDispatch('homeForm')(dispatch) }
 )(MetaForm);
 
 
