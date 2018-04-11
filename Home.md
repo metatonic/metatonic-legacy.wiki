@@ -42,3 +42,18 @@ ReactDOM.render(
 
 # Angular, Vue, Ember, AnuglarJs, Knockout, Backbone, VueX, Flux, etc
 Right now React and Redux are the only view and state layers that have implementations but metatonic was designed to be able to be extended with plugins for any view library that works well with one way binding and should work well with any flux/redux style view management solution that accepts actions/events and gives state object(s).  In fact the react and redux layers are really just official plugins themselves.
+
+# Server
+```` TypeScript
+import express from 'express';
+import {metatonicServer} from 'metatonic-server'
+import * as dbDriver from 'metatonic-couchbase'
+var app = express()
+
+function getContextFromRequest(req) {
+   // authorization code
+}
+
+app.all('/api/records', metaonicServer.recordRequestHandler(dbDriver, getContextFromRequest);
+
+````
