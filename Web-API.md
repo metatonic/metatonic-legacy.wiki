@@ -1,4 +1,12 @@
 # [[ Records ]]
+- `GET /api/records`
+```` JSON
+{
+  "links": [
+    { "rel": "houses, "href": "/api/records/houses" }
+  ]
+}
+````
 - `GET /api/records/${pluralRecordName}`
     - Url parameters may be optionally added
 - `GET /api/records/${pluralRecordName}/${recordId}`
