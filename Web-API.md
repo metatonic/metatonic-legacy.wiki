@@ -3,7 +3,7 @@
 ```` JSON
 {
   "links": [
-    { "rel": "houses, "href": "/api/records/houses" }
+    { "rel": "houses", "href": "/api/records/houses" }
   ]
 }
 ````
