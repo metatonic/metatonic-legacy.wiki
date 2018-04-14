@@ -24,7 +24,7 @@
 * [[ Built-in Validations ]]
 * [[ Custom Validations ]]
 
-## Web API
+## [[ Web API ]]
 * [[ Records ]]
 * [[ Documentation ]]
 * [[ Schema ]]
