@@ -26,3 +26,5 @@
 
 ## [[ Web API ]]
 * [[ Records ]]
+* [[ Documentation ]]
+* [[ Schema ]]
