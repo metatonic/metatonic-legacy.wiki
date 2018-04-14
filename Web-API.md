@@ -8,4 +8,8 @@
 - `PUT /api/records/${pluralRecordName}/${recordId}`
 - `DELETE /api/records/${pluralRecordName}/${recordId}`
 # [[ Documentation ]]
+- `GET /api/docs`
+- `GET /api/docs/${pluralRecordName}`
 # [[ Schema ]]
+- `GET /api/schema`
+- `GET /api/schema/${pluralRecordName}`
