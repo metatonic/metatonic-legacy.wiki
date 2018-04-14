@@ -1,15 +1,16 @@
-# /api/_schema
+# /api/schema
 
-# /api/_docs
+# /api/schema/${pluralRecordName}
+
+# /api/docs
+
+# /api/docs/${pluralRecordName}
 
 # /api/records/${pluralRecordName}
 Url parameters may be optionally added
 
 # /api/records/${pluralRecordName}/${recordId}
 
-# /api/records/${pluralRecordName}/_schema
-
-# /api/records/${pluralRecordName}/_docs
-
 # /api/records/${pluralRecordName}/${filterName}
+Url parameters may be optionally added
 
