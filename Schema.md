@@ -1,0 +1,2 @@
+- `GET /api/schema`
+- `GET /api/schema/${pluralRecordName}`
