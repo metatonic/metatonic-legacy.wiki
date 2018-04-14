@@ -1,0 +1,2 @@
+- `GET /api/docs`
+- `GET /api/docs/${pluralRecordName}`
