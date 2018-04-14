@@ -1,4 +1,11 @@
 # [[ Records ]]
-
+- `GET /api/records/${pluralRecordName}`
+    - Url parameters may be optionally added
+- `GET /api/records/${pluralRecordName}/${recordId}`
+- `GET /api/records/${pluralRecordName}/${filterName}`
+    - Url parameters may be optionally added
+- `POST /api/records/${pluralRecordName}`
+- `PUT /api/records/${pluralRecordName}/${recordId}`
+- `DELETE /api/records/${pluralRecordName}/${recordId}`
 # [[ Documentation ]]
 # [[ Schema ]]
