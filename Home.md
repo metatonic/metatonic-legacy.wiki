@@ -12,10 +12,7 @@ Super basic single form boilerplate
 let metatonicApp = createMetatonicReduxApp();
 let context = metatonicApp.contexts.default;
 let appReducer = combineReducers({
-    homeForm: context.createFormReducer({
-        formId: 'homeForm',
-        contexts: 'default' // not really needed but here to show you that you can have multiple metatonic setups
-    })
+    homeForm: context.createFormReducer('homeForm')
 })
 let store = createStore(appReducer, inititialFormState, applyMiddleware(metatonicApp));
 
