@@ -3,7 +3,7 @@
 To install
 
 ````bash
-npm install --save metatonic-core metatonic-react metatonic-redux metatonic-react-redux 
+npm install --save metatonic-core metatonic-react metatonic-redux metatonic-redux-thunk 
 ````
 
 
@@ -12,14 +12,11 @@ Super basic single form boilerplate
 let metatonicApp = createMetatonicReduxApp();
 let context = metatonicApp.contexts.default;
 let appReducer = combineReducers({
-    homeForm: context.createFormReducer('homeForm')
+    metatonic: app.metatonicReducer
 })
-let store = createStore(appReducer, inititialFormState, applyMiddleware(metatonicApp));
+let store = createStore(appReducer, inititialFormState, applyMiddleware(metatonicApp.thunkMiddleware));
 
-let HomeMetaForm = connect(
-    ({homeForm}) => context.mapStateToProps(homeForm)
-     (dispatch)  => context.mapStateToDispatch('homeForm')(dispatch) }
-)(MetaForm);
+let HomeMetaForm = context.createReduxThunkForm('homeForm');
 
 
 export class App extends React.Component {
